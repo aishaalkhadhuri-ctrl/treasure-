@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Treasure Voyage – Subject-Verb Agreement Challenge</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English+SC&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="home">
+  <h1 class="title">The Treasure Voyage</h1>
+  <div class="sub">Subject-Verb Agreement Challenge</div>
+  <div class="scene" aria-hidden="true">
+    <div class="sea-line"></div>
+    <svg class="map-art" viewBox="0 0 120 90"><path d="M6 10 L40 4 L80 12 L114 6 L110 78 L76 84 L40 76 L8 84Z" fill="#f3e5bf" stroke="#79532F" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M24 60 Q40 30 60 46 T98 28" fill="none" stroke="#79532F" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
+      <path d="M92 20 l12 12 M104 20 l-12 12" stroke="#b5382a" stroke-width="5" stroke-linecap="round"/></svg>
+    <div class="ship-main" id="homeShip"></div>
+    <div class="chest-art" id="homeChest"></div>
+    <div class="wave"></div>
+  </div>
+  <div class="actions">
+    <a class="btn btn-gold" href="host.html">⚓ Host a Game</a>
+    <a class="btn btn-wood" href="play.html">🧭 Join a Game</a>
+  </div>
+  <p class="muted" style="font-weight:700;margin:6px 0 0">Host a Game is for the teacher · Join a Game is for student teams</p>
+</main>
+<script src="common.js"></script>
+<script>
+  document.getElementById('homeShip').innerHTML = TV.ship('#c0392b');
+  document.getElementById('homeChest').innerHTML = TV.chest(true);
+  document.querySelector('#homeChest .chest').classList.add('open');
+</script>
+</body>
+</html>
